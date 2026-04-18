@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "PodCache",
+    "slug": "podcache-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "podcache",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.podcache.app"
+    },
+    "android": {
+      "package": "com.podcache.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-router"]
+  }
+}
